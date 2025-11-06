@@ -1,0 +1,13 @@
+neo4j:
+  uri: "bolt://localhost:7687"
+  username: "neo4j"
+  password: "12345678"
+  database: "neo4j"
+
+data:
+  entities_file: "datasets/graphrag_output/entities.parquet"
+  relationships_file: "datasets/graphrag_output/relationships.parquet"
+  communities_file: "datasets/graphrag_output/communities.parquet"
+
+batch:
+  batch_size: 1000
